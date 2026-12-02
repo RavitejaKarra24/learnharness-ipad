@@ -1,0 +1,7 @@
+.DS_Store
+DerivedData/
+build/
+ios/LearnHarness.xcodeproj/xcuserdata/
+ios/LearnHarness.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+ios/Signing.local.xcconfig
